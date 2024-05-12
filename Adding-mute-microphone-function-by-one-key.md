@@ -5,7 +5,7 @@ Procedure :
 - Speak out loud once (e.g. say: mute) just for Whisper to continue with the text input mode feature.
 Normally the NPC goes into waiting mode, without listening to you
 
-To activate the microphone, simply write a Mantella question for the NPC, then continue by pressing the F8 key again.
+To re-activate the microphone, simply write a Mantella question for the NPC, then continue by pressing the F8 key again.
 
 
 Disabling the debug mode only condition
